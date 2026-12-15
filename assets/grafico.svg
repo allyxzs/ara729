@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f8f2de"/>
+<text x="36" y="46" font-family="Georgia,serif" font-size="25" fill="#2e2a1e">ARA 729 Auditor de Infra — pontuação 0/100, 17 achados</text>
+<rect x="36" y="76" width="248" height="150" fill="#e58f7d" stroke="#2e2a1e" stroke-width="5"/>
+<text x="54" y="114" font-family="Georgia,serif" font-size="19" fill="#2e2a1e">REDE</text>
+<text x="54" y="172" font-family="Georgia,serif" font-size="44" fill="#2e2a1e">3</text>
+<text x="54" y="200" font-family="Georgia,serif" font-size="15" fill="#57503a">achado(s)</text>
+<rect x="292" y="76" width="248" height="150" fill="#f0b49a" stroke="#2e2a1e" stroke-width="5"/>
+<text x="310" y="114" font-family="Georgia,serif" font-size="19" fill="#2e2a1e">DADOS</text>
+<text x="310" y="172" font-family="Georgia,serif" font-size="44" fill="#2e2a1e">4</text>
+<text x="310" y="200" font-family="Georgia,serif" font-size="15" fill="#57503a">achado(s)</text>
+<rect x="548" y="76" width="248" height="150" fill="#e58f7d" stroke="#2e2a1e" stroke-width="5"/>
+<text x="566" y="114" font-family="Georgia,serif" font-size="19" fill="#2e2a1e">IDENTIDADE</text>
+<text x="566" y="172" font-family="Georgia,serif" font-size="44" fill="#2e2a1e">1</text>
+<text x="566" y="200" font-family="Georgia,serif" font-size="15" fill="#57503a">achado(s)</text>
+<rect x="36" y="234" width="248" height="150" fill="#e58f7d" stroke="#2e2a1e" stroke-width="5"/>
+<text x="54" y="272" font-family="Georgia,serif" font-size="19" fill="#2e2a1e">COMPUTAÇÃO</text>
+<text x="54" y="330" font-family="Georgia,serif" font-size="44" fill="#2e2a1e">2</text>
+<text x="54" y="358" font-family="Georgia,serif" font-size="15" fill="#57503a">achado(s)</text>
+<rect x="292" y="234" width="248" height="150" fill="#e58f7d" stroke="#2e2a1e" stroke-width="5"/>
+<text x="310" y="272" font-family="Georgia,serif" font-size="19" fill="#2e2a1e">SEGREDOS</text>
+<text x="310" y="330" font-family="Georgia,serif" font-size="44" fill="#2e2a1e">2</text>
+<text x="310" y="358" font-family="Georgia,serif" font-size="15" fill="#57503a">achado(s)</text>
+<rect x="548" y="234" width="248" height="150" fill="#f5cf9a" stroke="#2e2a1e" stroke-width="5"/>
+<text x="566" y="272" font-family="Georgia,serif" font-size="19" fill="#2e2a1e">GOVERNANÇA</text>
+<text x="566" y="330" font-family="Georgia,serif" font-size="44" fill="#2e2a1e">5</text>
+<text x="566" y="358" font-family="Georgia,serif" font-size="15" fill="#57503a">achado(s)</text>
+<text x="36" y="434" font-family="Georgia,serif" font-size="16" fill="#57503a">crítica 5 · alta 5 · média 4 · baixa 3 · 7 recursos inspecionados</text>
+</svg>
