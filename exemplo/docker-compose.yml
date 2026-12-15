@@ -1,0 +1,12 @@
+services:
+  api:
+    image: minha-api:latest
+    privileged: true
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - DATABASE_PASSWORD=outra-senha-literal
+  banco:
+    image: postgres:16
+    ports:
+      - "5432:5432"
